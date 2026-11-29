@@ -67,4 +67,41 @@ Depois acesse `http://localhost:5500/html/login.html`.
 ├── images/
 └── js/
     ├── auth.js            # login, cadastro, logout e verificação do token
-    ├── protect.js         #
+    ├── protect.js         # protege o feed contra acesso sem sessão válida
+    ├── posts.js           # feed, curtidas, comentários e perfil
+    ├── asideData.js       # destaques, atividade recente e pessoas
+    └── login.js
+```
+
+## API
+
+O backend é um webservice fornecido pelo professor e **não faz parte deste repositório**. Base: `https://ifsp.trojahn.uk/redesocial`. As rotas protegidas recebem o cabeçalho `Authorization: Bearer <token>`.
+
+| Recurso | Operações usadas |
+|---|---|
+| `/usuarios/` | cadastrar (`POST`), listar (`GET`) |
+| `/usuarios/login` | entrar (`POST`) |
+| `/posts/` | listar (`GET`), publicar (`POST`) |
+| `/posts/{id}` | editar (`PUT`), excluir (`DELETE`) |
+| `/posts/{id}/likes` | curtir e descurtir (`POST`) |
+| `/posts/{id}/comentarios` | comentar (`POST`) |
+| `/comentarios/{id}` | editar (`PUT`), excluir (`DELETE`) |
+
+## Decisões técnicas
+
+- **Sem frameworks e sem build:** só arquivos estáticos, servidos como estão.
+- **Textos do usuário sempre via `textContent`**, para evitar injeção de HTML.
+- **Redesenho completo do feed** (`get_posts`) após cada ação que altera dados, mantendo a tela sempre igual ao servidor.
+- **Verificação do token antes das ações** e redirecionamento ao login quando a sessão expira.
+
+## Possíveis melhorias
+
+- Paginação do feed
+- Atualização dos cards laterais sem recarregar a página
+- Modo escuro
+- Testes automatizados
+
+## Autor
+
+**João Vitor Garcia**, estudante de Engenharia de Software no IFSP, campus São Carlos.
+GitHub: [@Jotebs](https://github.com/Jotebs)
