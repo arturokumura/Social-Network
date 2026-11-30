@@ -35,13 +35,18 @@ Rede social feita com **HTML, CSS e JavaScript puro** (sem frameworks), que cons
 - **JWT**: decodificação do token no cliente para obter o id do usuário e conferir a validade
 - [Lucide](https://lucide.dev) para os ícones da coluna lateral (via CDN)
 
-## Como executar
+## ▶️ Como executar
 
-O projeto usa **módulos ES**, que não funcionam abrindo o HTML com duplo clique (`file://`). É preciso um servidor local:
+1. Clone o repositório:
 
-**Live Server (VS Code)**
-1. Abra a pasta do projeto no VS Code.
-2. Clique com o botão direito em `html/login.html` e escolha **Open with Live Server**.
+   ```bash
+   git clone https://github.com/arturokumura/Social-Network.git
+   ```
+
+2. Abra a pasta `Social-Network` no VS Code e execute o `index.html` com a extensão **Live Server** (ou outro servidor local).
+3. Faça login com uma conta cadastrada na API.
+
+> É necessária conexão com a internet, pois os dados vêm da API.
 
 **Python**
 ```bash
@@ -101,7 +106,11 @@ O backend é um webservice fornecido pelo professor e **não faz parte deste rep
 - Modo escuro
 - Testes automatizados
 
-## Autor
+## 👥 Desenvolvedores
 
-**João Vitor Garcia**, estudante de Engenharia de Software no IFSP, campus São Carlos.
-GitHub: [@Jotebs](https://github.com/Jotebs)
+- João Vitor Garcia ([@Jotebs](https://github.com/Jotebs))
+- Artur Okumura ([@arturokumura](https://github.com/arturokumura))
+
+## 📄 Licença
+
+Projeto desenvolvido para fins acadêmicos.
